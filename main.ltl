@@ -1,0 +1,15 @@
+// lateralus-rosetta-web/main.ltl
+//
+// Side-by-side Lateralus / Rust / Python / Go translations.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-rosetta-web v0.1.0")
+    io::println("Side-by-side Lateralus / Rust / Python / Go translations.")
+    0
+}
